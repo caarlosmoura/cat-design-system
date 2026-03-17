@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block admin / sensitive paths (add more as needed)
+Disallow: /cgi-bin/
+Disallow: /.htaccess
+
+# Sitemap location — update with your real domain
+Sitemap: https://yourdomain.com/sitemap.xml

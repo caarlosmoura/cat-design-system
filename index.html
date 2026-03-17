@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carlos Moura — Building immersive web experiences at the intersection of code and 3D design.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Moura — Digital Reality Architect">
+  <meta property="og:description" content="Building immersive web experiences at the intersection of code and 3D design.">
+
+  <title>Carlos Moura — Digital Reality Architect</title>
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600&family=JetBrains+Mono:wght@300;400&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Preload critical video -->
+  <link rel="preload" as="video" href="assets/videos/hero-bg.mp4">
+</head>
+<body>
+
+  <!-- ══ Scroll progress ══ -->
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- ══ Custom cursor ══ -->
+  <div id="c-dot"  aria-hidden="true"></div>
+  <div id="c-ring" aria-hidden="true"></div>
+
+  <!-- ══ Side labels ══ -->
+  <span class="side-label side-label--left"  aria-hidden="true">Carlos Moura</span>
+  <span class="side-label side-label--right" aria-hidden="true">Est. 2026</span>
+
+  <!-- ══════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════ -->
+  <header id="nav" role="banner">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Go to top">
+        <span class="nav__logo-name">Carlos Moura.</span>
+        <span class="nav__logo-sub">Portfolio V1.0</span>
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="nav__burger" id="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav__links" id="nav-links" role="navigation" aria-label="Main">
+        <a href="#about"    class="nav__link" data-text="About">About</a>
+        <a href="#services" class="nav__link" data-text="Services">Services</a>
+        <a href="#work"     class="nav__link" data-text="Work">Work</a>
+        <a href="#contact"  class="nav__link" data-text="Contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ══════════════════════════════════
+       § HERO
+  ══════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+
+    <!-- Video background -->
+    <div class="hero__video-wrap" aria-hidden="true">
+      <video
+        id="hero-video"
+        class="hero__video"
+        src="assets/videos/hero-bg.mp4"
+        autoplay muted loop playsinline
+        preload="auto"
+      ></video>
+      <div class="hero__video-overlay"></div>
+      <!-- Gradient vignette -->
+      <div class="hero__vignette"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="tag">Digital Reality Architect</span>
+        <span class="hero__dot" aria-hidden="true"></span>
+        <span class="tag" id="hero-status">System Online</span>
+      </div>
+
+      <h1 class="hero__title" aria-label="Building the Tangible Future">
+        <span class="hero__mask"><span class="hero__line" id="hl-0">Building</span></span>
+        <span class="hero__mask"><span class="hero__line hero__line--serif" id="hl-1">The Tangible</span></span>
+        <span class="hero__mask"><span class="hero__line hero__line--dim" id="hl-2">Future</span></span>
+      </h1>
+
+      <p class="hero__sub" id="hero-sub">
+        A multidisciplinary engineer merging
+        <strong>high-performance code</strong> with
+        <strong>immersive 3D environments</strong>.
+        Designing the next layer of the web.
+      </p>
+
+      <div class="hero__cta" id="hero-cta">
+        <a href="#work" class="btn btn--white">View Work</a>
+        <a href="#contact" class="btn btn--ghost">Start a Project</a>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll to explore</span>
+    </div>
+
+    <!-- Corner meta -->
+    <div class="hero__corner" aria-hidden="true">
+      <span class="tag" id="hero-year">2026</span>
+    </div>
+  </section>
+
+
+  <!-- ══ MARQUEE TICKER ══ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee-track"></div>
+  </div>
+
+
+  <!-- ══════════════════════════════════
+       § ABOUT
+  ══════════════════════════════════ -->
+  <section id="about" class="section" aria-label="About">
+    <div class="section__inner">
+
+      <div class="section__header reveal">
+        <span class="tag section__tag">01 — About</span>
+        <h2 class="section__title">
+          Precision<br>
+          <em class="section__title-serif">Engineering</em>
+        </h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p class="about__lead">
+            I build at the intersection of <strong>engineering rigour</strong>
+            and <strong>creative vision</strong> — translating complex ideas into
+            breathtaking digital realities.
+          </p>
+          <p class="about__body">
+            With expertise spanning WebGL, real-time 3D, and scalable front-end
+            architecture, I partner with ambitious teams to craft experiences
+            that push the boundaries of what the browser can do.
+          </p>
+          <div class="about__stats">
+            <div class="about__stat reveal">
+              <span class="about__stat-num">7+</span>
+              <span class="about__stat-label">Years of craft</span>
+            </div>
+            <div class="about__stat reveal">
+              <span class="about__stat-num">40+</span>
+              <span class="about__stat-label">Projects shipped</span>
+            </div>
+            <div class="about__stat reveal">
+              <span class="about__stat-num">12</span>
+              <span class="about__stat-label">Awards received</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__skills reveal">
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-dot"></span><span>WebGL / Three.js</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>React &amp; Next.js</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>GSAP &amp; Motion</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>Spatial UI Design</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>Generative Systems</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>Design Systems</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>Node.js / API</span></div>
+            <div class="skill-item"><span class="skill-dot"></span><span>Creative Direction</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ SEP ══ -->
+  <div class="sep" aria-hidden="true"></div>
+
+
+  <!-- ══════════════════════════════════
+       § SERVICES
+  ══════════════════════════════════ -->
+  <section id="services" class="section" aria-label="Services">
+    <div class="section__inner">
+
+      <div class="section__header reveal">
+        <span class="tag section__tag">02 — Services</span>
+        <h2 class="section__title">
+          What I<br>
+          <em class="section__title-serif">Build</em>
+        </h2>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card reveal" data-index="01">
+          <div class="service-card__num">01</div>
+          <h3 class="service-card__title">WebGL &amp; 3D Experiences</h3>
+          <p class="service-card__body">
+            Real-time 3D environments, interactive scenes and immersive
+            WebGL applications that transform how users engage with your brand.
+          </p>
+          <div class="service-card__tags">
+            <span>Three.js</span><span>GLSL</span><span>WebGL</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal" data-index="02">
+          <div class="service-card__num">02</div>
+          <h3 class="service-card__title">Motion &amp; Interaction</h3>
+          <p class="service-card__body">
+            Scroll-driven narratives, micro-interactions and GSAP-powered
+            animations that bring digital products to life.
+          </p>
+          <div class="service-card__tags">
+            <span>GSAP</span><span>ScrollTrigger</span><span>CSS Motion</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal" data-index="03">
+          <div class="service-card__num">03</div>
+          <h3 class="service-card__title">Design Systems</h3>
+          <p class="service-card__body">
+            Scalable, token-driven design systems that unify teams and
+            accelerate product development without sacrificing craft.
+          </p>
+          <div class="service-card__tags">
+            <span>Tokens</span><span>Components</span><span>Docs</span>
+          </div>
+        </div>
+
+        <div class="service-card reveal" data-index="04">
+          <div class="service-card__num">04</div>
+          <h3 class="service-card__title">Creative Engineering</h3>
+          <p class="service-card__body">
+            From concept to deployment — bridging the gap between
+            ambitious design vision and performant technical execution.
+          </p>
+          <div class="service-card__tags">
+            <span>React</span><span>Next.js</span><span>Node</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEP ══ -->
+  <div class="sep" aria-hidden="true"></div>
+
+
+  <!-- ══════════════════════════════════
+       § WORK
+  ══════════════════════════════════ -->
+  <section id="work" class="section" aria-label="Selected Work">
+    <div class="section__inner">
+
+      <div class="section__header reveal">
+        <span class="tag section__tag">03 — Selected Work</span>
+        <h2 class="section__title">
+          Precision<br>
+          <em class="section__title-serif">Projects</em>
+        </h2>
+      </div>
+
+      <div class="work__list">
+
+        <article class="work-item reveal" tabindex="0">
+          <div class="work-item__left">
+            <span class="work-item__num">01</span>
+            <div>
+              <h3 class="work-item__title">Chronos OS</h3>
+              <p class="work-item__desc">Spatial operating system interface for next-gen hardware</p>
+            </div>
+          </div>
+          <div class="work-item__right">
+            <span class="work-item__cat">Spatial Interface</span>
+            <span class="work-item__year">2026</span>
+          </div>
+        </article>
+
+        <article class="work-item reveal" tabindex="0">
+          <div class="work-item__left">
+            <span class="work-item__num">02</span>
+            <div>
+              <h3 class="work-item__title">Nebula AI</h3>
+              <p class="work-item__desc">Generative visual engine for real-time content synthesis</p>
+            </div>
+          </div>
+          <div class="work-item__right">
+            <span class="work-item__cat">Generative Engine</span>
+            <span class="work-item__year">2023</span>
+          </div>
+        </article>
+
+        <article class="work-item reveal" tabindex="0">
+          <div class="work-item__left">
+            <span class="work-item__num">03</span>
+            <div>
+              <h3 class="work-item__title">Vanguard</h3>
+              <p class="work-item__desc">3D data visualisation platform for fintech analytics</p>
+            </div>
+          </div>
+          <div class="work-item__right">
+            <span class="work-item__cat">Fintech 3D Viz</span>
+            <span class="work-item__year">2023</span>
+          </div>
+        </article>
+
+        <article class="work-item reveal" tabindex="0">
+          <div class="work-item__left">
+            <span class="work-item__num">04</span>
+            <div>
+              <h3 class="work-item__title">Lumina</h3>
+              <p class="work-item__desc">Award-winning WebGL immersive brand experience</p>
+            </div>
+          </div>
+          <div class="work-item__right">
+            <span class="work-item__cat">WebGL Experience</span>
+            <span class="work-item__year">2022</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ SEP ══ -->
+  <div class="sep" aria-hidden="true"></div>
+
+
+  <!-- ══════════════════════════════════
+       § CONTACT
+  ══════════════════════════════════ -->
+  <section id="contact" class="section contact" aria-label="Contact">
+    <div class="contact__glow" aria-hidden="true"></div>
+    <div class="section__inner contact__inner">
+
+      <span class="tag contact__eyebrow reveal">Initiate Protocol — 04</span>
+
+      <h2 class="contact__title reveal">
+        Let's Build<br>
+        <em class="contact__title-serif">The Future</em>
+      </h2>
+
+      <p class="contact__sub reveal">
+        Have an ambitious project in mind? Let's talk about how we can
+        push the boundaries of digital together.
+      </p>
+
+      <div class="contact__actions reveal">
+        <a href="mailto:hello@alexdev.io" class="btn btn--white btn--lg">Start a Project</a>
+        <a href="#" class="btn btn--ghost btn--lg">Download CV</a>
+      </div>
+
+      <div class="contact__socials reveal">
+        <a href="#" class="contact__social" aria-label="GitHub">GH</a>
+        <span class="contact__social-sep" aria-hidden="true">/</span>
+        <a href="#" class="contact__social" aria-label="LinkedIn">LI</a>
+        <span class="contact__social-sep" aria-hidden="true">/</span>
+        <a href="#" class="contact__social" aria-label="Twitter">TW</a>
+        <span class="contact__social-sep" aria-hidden="true">/</span>
+        <a href="#" class="contact__social" aria-label="Dribbble">DR</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">Carlos Moura.</span>
+        <span class="footer__copy">© 2026 — All rights reserved</span>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__status">
+        <span class="footer__status-dot" aria-hidden="true"></span>
+        <span class="tag">System Status: Online</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ══ Scripts ══ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
